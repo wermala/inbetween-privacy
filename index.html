@@ -21,7 +21,7 @@ th, td { text-align:left; vertical-align:top; padding:6px 8px; border-bottom:1px
 <main>
 <h1>InBetween</h1>
 <p class="meta">Politique de confidentialité</p>
-<p class="meta">Responsable : <strong>Ryuuku App</strong>, Suisse — contact : <strong>contact@ryuuku.ch</strong><br>Version 0.4 · dernière mise à jour : 27 décembre 2026</p>
+<p class="meta">Responsable : <strong>Ryuuku App</strong>, Suisse — contact : <strong>contact@ryuuku.ch</strong><br>Version 0.5 · dernière mise à jour : 27 décembre 2026</p>
 
 <h2>Qui est responsable de vos données</h2>
 <p>InBetween est édité par <strong>Ryuuku App</strong>, Suisse. Contact pour toute question sur vos données : <strong>contact@ryuuku.ch</strong>.</p>
@@ -35,14 +35,24 @@ th, td { text-align:left; vertical-align:top; padding:6px 8px; border-bottom:1px
 <tr><td>Messages entre parents, et ceux que vous avez déjà lus (visible de vous seul)</td><td>Permettre la communication ; ils sont horodatés et ne peuvent être ni modifiés ni supprimés, pour garder une trace fiable</td></tr>
 <tr><td>Informations sur les enfants (prénom, date de naissance, santé, école…)</td><td>Partager les informations utiles entre les deux foyers</td></tr>
 <tr><td>Dépenses et règlements</td><td>Calculer qui doit combien à qui</td></tr>
+<tr><td>Points donnés aux dates lors d'un partage à l'aveugle</td><td>Calculer un partage des vacances ; l'autre parent ne les voit jamais, et ils sont effacés dès que ce partage est accepté ou abandonné</td></tr>
+<tr><td>Accords entre parents (texte, dates, versions)</td><td>Garder vos règles communes et vous rappeler de les relire</td></tr>
 </table>
 <p>Nous ne collectons <strong>pas</strong> votre localisation, vos contacts ni vos photos (sauf celles que vous ajoutez vous-même). Il n'y a <strong>ni publicité, ni traçage, ni revente</strong> de données.</p>
 
 <h2>Qui voit vos données</h2>
 <ul>
 <li><strong>Les membres de votre espace famille</strong> : l'autre parent et les personnes que vous invitez, selon les droits que vous leur donnez. Une personne invitée pour l'agenda (p. ex. une nounou) ne voit pas les messages.</li>
-<li><strong>Nos sous-traitants techniques</strong> : l'hébergeur de la base de données (Supabase, serveurs en Europe), sous contrat et sans droit d'utiliser vos données pour leur propre compte.</li>
+<li><strong>Nos sous-traitants techniques</strong> : l'hébergeur de la base de données (Supabase, serveurs en Europe) et, si vous activez les notifications, Google (Firebase), sous contrat et sans droit d'utiliser vos données pour leur propre compte.</li>
 </ul>
+
+<h2>Les notifications</h2>
+<p>Si vous les activez, l'app vous prévient quand l'autre parent vous écrit ou attend votre réponse. Les avis passent par <strong>Firebase Cloud Messaging</strong>, un service de Google, qui peut traiter ces données hors de Suisse, notamment aux États-Unis.</p>
+<ul>
+<li><strong>Google reçoit</strong> : un identifiant technique de l'app sur votre téléphone, votre adresse IP, le modèle et la version Android du téléphone, la version de l'app, le type d'avis (message, planning ou frais) et l'identifiant technique de la conversation.</li>
+<li><strong>Google ne reçoit pas</strong> de notre part : votre nom, votre e-mail, le texte ou le sujet de vos messages, les montants, ni aucune information sur vos enfants.</li>
+</ul>
+<p>Tant que vous n'activez pas les notifications, l'app ne vous inscrit pas à ce service. Vous pouvez les désactiver à tout moment dans les réglages : l'identifiant est alors retiré de notre serveur, ou à la prochaine ouverture de l'app si vous êtes hors ligne. Il l'est aussi si vous n'ouvrez plus l'app pendant trois mois.</p>
 
 <h2>Vos jours de garde dans votre agenda</h2>
 <p>Si vous l'activez, l'app écrit vos jours de garde dans l'agenda du téléphone que vous choisissez, sans le nom des enfants ni de l'autre parent. Dans un agenda Google, ces dates sont alors aussi enregistrées par Google, selon ses propres règles. Désactiver cette option retire ce qu'elle a écrit.</p>
@@ -60,7 +70,7 @@ th, td { text-align:left; vertical-align:top; padding:6px 8px; border-bottom:1px
 <p>Tant que votre espace famille existe. Vous pouvez supprimer votre compte à tout moment dans l'app (Réglages, « Confidentialité et sécurité ») ou <a href="suppression-compte/">par e-mail</a>.</p>
 <ul>
 <li><strong>Effacé</strong> : votre adresse e-mail, votre profil, votre accès et vos invitations.</li>
-<li><strong>Conservé pour l'autre parent</strong>, s'il utilise encore l'espace : l'historique commun (planning, messages, dépenses, fiches des enfants), qui peut lui servir de preuve. Vos messages y sont signés « Parent A » ou « Parent B ».</li>
+<li><strong>Conservé pour l'autre parent</strong>, s'il utilise encore l'espace : l'historique commun (planning, messages, dépenses, accords, fiches des enfants), qui peut lui servir de preuve. Vos messages y sont signés « Parent A » ou « Parent B ».</li>
 <li><strong>Tout est effacé</strong> quand le dernier parent de l'espace supprime son compte.</li>
 </ul>
 <p>Des copies de sauvegarde et des journaux techniques peuvent subsister un temps limité chez l'hébergeur.</p>
